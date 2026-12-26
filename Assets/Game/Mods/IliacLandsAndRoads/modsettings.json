@@ -1,0 +1,110 @@
+{
+  "Version": "1.0",
+  "Sections": [
+    {
+      "Name": "Roads",
+      "Description": "Startup only. Set before entering the game.",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "VillageThroughRoads",
+          "Description": "Route roads through villages, hamlets and homesteads and move roadside houses. Disable to preserve the original layout and use bypasses only. Restart required.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "RoadSurface",
+          "Description": "Dirt: all unpaved. Mixed: pave main roads. Paved: pave main and secondary roads. Trails stay dirt.",
+          "KeyType": "MultipleChoice",
+          "Options": [
+            "Dirt",
+            "Mixed",
+            "Paved"
+          ],
+          "Value": 1,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.MultipleChoiceKey"
+        }
+      ]
+    },
+    {
+      "Name": "Rivers",
+      "Description": "Startup only. Set before entering the game.",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "RiversEnabled",
+          "Description": "Generate shallow rivers with passable road crossings. Requires standard terrain materials.",
+          "KeyType": "Toggle",
+          "Value": true,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "RiverWidthPercent",
+          "Description": "Width of river channels.",
+          "KeyType": "SliderInt",
+          "Min": 50,
+          "Max": 250,
+          "Value": 100,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        },
+        {
+          "Name": "RiverDensityPercent",
+          "Description": "Higher values add smaller tributaries.",
+          "KeyType": "SliderInt",
+          "Min": 25,
+          "Max": 300,
+          "Value": 100,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        }
+      ]
+    },
+    {
+      "Name": "Terrain",
+      "Description": "Startup only. Set before entering the game.",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "MountainousnessPercent",
+          "Description": "0 removes added relief. 300 is the default. Mountain regions have stronger ridges than the plains.",
+          "KeyType": "SliderInt",
+          "Min": 0,
+          "Max": 600,
+          "Value": 300,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        }
+      ]
+    },
+    {
+      "Name": "Vegetation",
+      "Description": "Startup only. Set before entering the game.",
+      "IsAdvanced": false,
+      "Keys": [
+        {
+          "Name": "DenseForests",
+          "Description": "Only applies to the default DFU vegetation generator. Restart to refresh existing terrain.",
+          "KeyType": "Toggle",
+          "Value": false,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.ToggleKey"
+        },
+        {
+          "Name": "ForestDensityPercent",
+          "Description": "Requires Dense Forests. Above 200, taller trees increasingly replace low vegetation in forest interiors. 100 keeps the original dense forest setting.",
+          "KeyType": "SliderInt",
+          "Min": 25,
+          "Max": 400,
+          "Value": 100,
+          "$version": "v1",
+          "$type": "DaggerfallWorkshop.Game.Utility.ModSupport.ModSettings.SliderIntKey"
+        }
+      ]
+    }
+  ]
+}

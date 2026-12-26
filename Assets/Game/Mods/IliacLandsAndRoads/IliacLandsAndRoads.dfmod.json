@@ -1,0 +1,24 @@
+{
+    "ModTitle": "Iliac Bay Enhancements - Lands & Roads",
+    "ModVersion": "0.1.90",
+    "ModAuthor": "briar33",
+    "ContactInfo": "",
+    "DFUnity_Version": "1.1.1",
+    "ModDescription": "Terrain, regional roads and real-time travel through the Iliac Bay.",
+    "GUID": "c170f061-282e-4e88-a9d5-d6be8bb960ca",
+    "Files": [
+        "Assets/Game/Mods/IliacLandsAndRoads/RoadRiver.shader",
+        "Assets/Game/Mods/IliacLandsAndRoads/RoadArray.shader",
+        "Assets/Game/Mods/IliacLandsAndRoads/RoadAtlas.shader",
+        "Assets/Game/Mods/IliacLandsAndRoads/LandsTerrain.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/SettlementRoads.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/SettlementBypass.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/RegionalRoads.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/RoadNavigation.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/RoadTravel.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/RoadMap.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/CityPerimeter.cs",
+        "Assets/Game/Mods/IliacLandsAndRoads/modsettings.json"
+    ],
+    "Dependencies": []
+}
