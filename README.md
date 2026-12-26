@@ -2,7 +2,7 @@
 
 Explore the Iliac Bay in Daggerfall Unity with reshaped terrain, regional roads and real-time travel.
 
-[View on Nexus Mods](https://www.nexusmods.com/daggerfallunity/mods/1525)
+This repository is a source code archive for development. [Download the ready-to-install mod on Nexus Mods](https://www.nexusmods.com/daggerfallunity/mods/1525).
 
 ## Building from source
 
